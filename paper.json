@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24410604",
     "current_version": 2,
     "doi": "10.5281/zenodo.24410605",
+    "kind": "note",
     "lean_source": {
       "revision": "8a9173761a0a8ce40a4238793b5c18e452f76446",
       "url": "https://github.com/the-omega-institute/trureturing/blob/8a9173761a0a8ce40a4238793b5c18e452f76446/D5/S1/Words/Patterns/BarkerCyclicRepetitionCounting.lean"
@@ -55,10 +56,12 @@
     "title": "Barker and Hardin's cyclic-repetition formulas and an extension of Fried's enumeration",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T05:37:13.639632398Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "hardin-barker-cyclic-repetitions"
