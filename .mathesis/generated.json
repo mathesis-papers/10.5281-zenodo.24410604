@@ -40,9 +40,9 @@
     "manuscript/hardin-barker-cyclic-repetitions-v2/verification-scope.json": "52381736c0686e16925bf22959182f3c711a1cea8853b73a3b1566c71593f6ab",
     "manuscript/hardin-barker-cyclic-repetitions-v2/verify.py": "ae235ab4d69727f82caf06b38e6cb923afcd4d0000a5729ffbd6e6fc9f31580c",
     "manuscript/hardin-barker-cyclic-repetitions-v2/verify_siblings.py": "95e555d38fad0ce6e4445c4d799333f79ec09b1277188d671e32492fbfde32e8",
-    "paper.json": "326b4b452a32a86f2edd13664a9c93c624d95fe671355417b8e7cbb2dfe8b5fe",
+    "paper.json": "6826349177a61d705c4b056630875efd693dc9e171dad97c7ed50f448c901e37",
     "paper.pdf": "8c217e515fb22c439dcd5dd943cfa5d3954c67718d9d9025fd087285c9aa28fa",
     "source.archive": "75f286e2423ed80f627ff5bcb4c7b1b26a1b9192c24af5c30b2a4a328d3039d5"
   },
-  "snapshot_identity": "ceb0cdcea02654b7a2250bebd489be5eed5c8c7c0457f4dd517f8226cb1404e8"
+  "snapshot_identity": "a84ebb3ea676e889131ccf4b747d8eb416e1b3d35a80914f68ebbdf5b1dcd1d6"
 }
